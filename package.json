@@ -21,12 +21,16 @@
     "deepseek",
     "dsh",
     "mcp",
+    "mcp-client",
     "model-context-protocol",
     "ai-image-detection",
     "ai-detector",
-    "synthidx",
-    "watermark",
+    "ai-generated-images",
+    "image-forensics",
+    "c2pa",
     "provenance",
+    "watermark",
+    "synthidx",
     "cordis-plugin"
   ],
   "dsh": {
