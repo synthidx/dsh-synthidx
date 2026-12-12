@@ -1,0 +1,8 @@
+# dsh-synthidx bundle layer: one plugin row connecting the agent to the
+# SynthIDX MCP server. Later layers (the profile's cordis.patch.yml, the
+# home-level patch, --patch overlays) can override this row by id.
+- insert:
+    - id: synthidx-mcp
+      name: dsh-synthidx
+      config:
+        serverUrl: https://mcp.synthidx.com/mcp

@@ -1,0 +1,65 @@
+{
+  "name": "dsh-synthidx",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "dsh",
+    "mcp",
+    "model-context-protocol",
+    "ai-image-detection",
+    "ai-detector",
+    "synthidx",
+    "watermark",
+    "provenance",
+    "cordis-plugin"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.3.0",
+    "node": ">=24.9.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0",
+    "@deepseek-ai/dsh-mcp-client": ">=0.2.0-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.1 <0.3.0",
+    "@modelcontextprotocol/client": ">=2.0.0 <3"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/server": "2.2.0",
+    "vitest": "^4.1.10",
+    "zod": "^4.4.3"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "author": "SynthIDX",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/synthidx/dsh-synthidx.git"
+  },
+  "homepage": "https://synthidx.com/mcp",
+  "bugs": {
+    "url": "https://github.com/synthidx/dsh-synthidx/issues"
+  }
+}
