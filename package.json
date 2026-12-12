@@ -41,11 +41,15 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.1.0",
-    "@deepseek-ai/dsh-mcp-client": ">=0.2.0-rc.1 <0.3.0",
-    "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.1 <0.3.0",
-    "@modelcontextprotocol/client": ">=2.0.0 <3"
+    "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-home-paths": "0.2.2-rc.5",
+    "@modelcontextprotocol/client": "2.2.0"
   },
   "devDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0",
+    "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-home-paths": "0.2.2-rc.5",
+    "@modelcontextprotocol/client": "2.2.0",
     "@modelcontextprotocol/server": "2.2.0",
     "vitest": "^4.1.10",
     "zod": "^4.4.3"
@@ -61,5 +65,19 @@
   "homepage": "https://synthidx.com/mcp",
   "bugs": {
     "url": "https://github.com/synthidx/dsh-synthidx/issues"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-mcp-client": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-home-paths": {
+      "optional": true
+    },
+    "@modelcontextprotocol/client": {
+      "optional": true
+    }
   }
 }
