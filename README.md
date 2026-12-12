@@ -1,5 +1,6 @@
 # SynthIDX for DeepSeek Harness
 
+[![npm version](https://img.shields.io/npm/v/dsh-synthidx.svg)](https://www.npmjs.com/package/dsh-synthidx)
 [![CI](https://github.com/synthidx/dsh-synthidx/actions/workflows/ci.yml/badge.svg)](https://github.com/synthidx/dsh-synthidx/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
