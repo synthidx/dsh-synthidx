@@ -47,13 +47,13 @@
     "@deepseek-ai/cordis": "~4.1.0",
     "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.5",
     "@deepseek-ai/dsh-home-paths": "0.2.2-rc.5",
-    "@modelcontextprotocol/client": "2.2.0"
+    "@modelcontextprotocol/client": "2.5.0"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "~4.1.0",
     "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.5",
     "@deepseek-ai/dsh-home-paths": "0.2.2-rc.5",
-    "@modelcontextprotocol/client": "2.2.0",
+    "@modelcontextprotocol/client": "2.5.0",
     "@modelcontextprotocol/server": "2.2.0",
     "vitest": "^4.1.10",
     "zod": "^4.4.3"
