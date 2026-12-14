@@ -4,7 +4,18 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # MCP SDK and test runner stay in lockstep with the DSH runtime we test
+      # against (0.2.2-rc.5 bundles @modelcontextprotocol/client 2.2.0); bumps
+      # are deliberate, not weekly.
+      - dependency-name: "@modelcontextprotocol/*"
+        versions: [">=2.3"]
+      - dependency-name: "vitest"
+        versions: [">=5"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    # Actions are pinned to the SHAs published in the HOL scanner template and
+    # our CI template; version bumps are reviewed by hand.
+    open-pull-requests-limit: 0
