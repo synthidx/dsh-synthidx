@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/dsh-synthidx.svg)](https://www.npmjs.com/package/dsh-synthidx)
 [![CI](https://github.com/synthidx/dsh-synthidx/actions/workflows/ci.yml/badge.svg)](https://github.com/synthidx/dsh-synthidx/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![HOL Guard Scanner](https://img.shields.io/badge/HOL%20Guard-passing-00a67e)](https://github.com/hashgraph-online/hol-guard)
 
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin for **SynthIDX AI image detection**. It connects the agent to the [SynthIDX](https://synthidx.com) MCP server so you can ask whether a photo, illustration or screenshot was AI-generated and get a calibrated verdict back.
 
